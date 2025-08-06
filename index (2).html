@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Currency Converter</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+  <link rel="stylesheet" href="conver.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Currency Converter</h1>
+    <form>
+      <div class="amount">
+        <p>Enter amount</p>
+        <input value="1" type="text" />
+      </div>
+      <div class="dropdown">
+        <!-- FROM -->
+        <div class="from">
+          <p>From</p>
+          <div class="select-container">
+            <img src="https://flagsapi.com/US/flat/64.png" />
+            <select name="from"></select>
+          </div>
+        </div>
+
+        <!-- ARROW ICON -->
+        <i class="fa-solid fa-arrow-right-arrow-left"></i>
+
+        <!-- TO -->
+        <div class="to">
+          <p>To</p>
+          <div class="select-container">
+            <img src="https://flagsapi.com/IN/flat/64.png" />
+            <select name="to"></select> <!-- ✅ FIXED name -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Converted Result -->
+      <div class="msg">1 USD = 80 INR</div>
+
+      <!-- Button -->
+      <button>Get Exchange Rate</button>
+    </form>
+  </div>
+
+  <script src="codes.js"></script>
+  <script src="conver.js"></script>
+</body>
+</html>
